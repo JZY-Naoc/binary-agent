@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="zh" viewBox="0 0 538 554" width="538" height="554" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, WenQuanYi Zen Hei, sans-serif">
+<metadata>sha256:f8065e14b2215aa2f39ac7ee8b156597d02cd18c8ac642cfe527e02d6de77777</metadata>
+<title id="title">Binary Agent 模块职责图</title>
+<defs>
+<marker id="normal" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#526886"/></marker>
+<marker id="optional" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#985021"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="12" fill="#f6f9fc"/>
+<path data-from="system" data-to="sci" d="M109.2 255 L212.9 51 Q217 43 226 43 L263 43" fill="none" stroke="#526886" stroke-width="1.7" marker-end="url(#normal)"/>
+<path data-from="system" data-to="spec" d="M114.8 255 L211.5 128.2 Q217 121 226 121 L281 121" fill="none" stroke="#526886" stroke-width="1.7" marker-end="url(#normal)"/>
+<path data-from="system" data-to="phot" d="M131.6 255 L209.5 203.9 Q217 199 226 199 L289 199" fill="none" stroke="#526886" stroke-width="1.7" marker-end="url(#normal)"/>
+<path data-from="system" data-to="lc" d="M171 277 L208 277 Q217 277 226 277 L284.5 277" fill="none" stroke="#526886" stroke-width="1.7" marker-end="url(#normal)"/>
+<path data-from="system" data-to="time" d="M131.6 299 L209.5 350.1 Q217 355 226 355 L280 355" fill="none" stroke="#526886" stroke-width="1.7" marker-end="url(#normal)"/>
+<path data-from="system" data-to="evol" d="M114.8 299 L211.5 425.8 Q217 433 226 433 L263.5 433" fill="none" stroke="#526886" stroke-width="1.7" marker-end="url(#normal)"/>
+<path data-from="system" data-to="ver" d="M109.2 299 L212.9 503 Q217 511 226 511 L285.5 511" fill="none" stroke="#526886" stroke-width="1.7" marker-end="url(#normal)"/>
+<g data-node="system">
+<rect x="25" y="255" width="146" height="44" rx="8" stroke="#19365c" stroke-width="1.4" fill="#19365c"/>
+<text x="98" y="282.4" text-anchor="middle" font-size="16" fill="#ffffff">Binary Agent</text>
+</g>
+<g data-node="sci">
+<rect x="263" y="21" width="250" height="44" rx="8" stroke="#809dcb" stroke-width="1.4" fill="#e6eefc"/>
+<text x="388" y="48.4" text-anchor="middle" font-size="16" fill="#183d75">Sci · 观测发现、语境与报告</text>
+</g>
+<g data-node="spec">
+<rect x="281" y="99" width="214" height="44" rx="8" stroke="#809dcb" stroke-width="1.4" fill="#e6eefc"/>
+<text x="388" y="126.4" text-anchor="middle" font-size="16" fill="#183d75">Spec · 光谱与视向速度</text>
+</g>
+<g data-node="phot">
+<rect x="289" y="177" width="198" height="44" rx="8" stroke="#809dcb" stroke-width="1.4" fill="#e6eefc"/>
+<text x="388" y="204.4" text-anchor="middle" font-size="16" fill="#183d75">Phot · 光谱能量分布</text>
+</g>
+<g data-node="lc">
+<rect x="284.5" y="255" width="207" height="44" rx="8" stroke="#809dcb" stroke-width="1.4" fill="#e6eefc"/>
+<text x="388" y="282.4" text-anchor="middle" font-size="16" fill="#183d75">LC · 光变与 PHOEBE</text>
+</g>
+<g data-node="time">
+<rect x="280" y="333" width="216" height="44" rx="8" stroke="#809dcb" stroke-width="1.4" fill="#e6eefc"/>
+<text x="388" y="360.4" text-anchor="middle" font-size="16" fill="#183d75">Time · 周期与参考历元</text>
+</g>
+<g data-node="evol">
+<rect x="263.5" y="411" width="249" height="44" rx="8" stroke="#809dcb" stroke-width="1.4" fill="#e6eefc"/>
+<text x="388" y="438.4" text-anchor="middle" font-size="16" fill="#183d75">Evol · MESA 就绪度与计划</text>
+</g>
+<g data-node="ver">
+<rect x="285.5" y="489" width="205" height="44" rx="8" stroke="#809dcb" stroke-width="1.4" fill="#e6eefc"/>
+<text x="388" y="516.4" text-anchor="middle" font-size="16" fill="#183d75">Ver · 证据核验与矫正</text>
+</g>
+</svg>

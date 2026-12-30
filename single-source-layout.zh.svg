@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="943" viewBox="0 0 896 943" role="img" lang="zh" aria-labelledby="title desc" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, WenQuanYi Zen Hei, sans-serif">
+<title id="title">单个目标的运行目录</title>
+<desc id="desc">通过产物索引和审核记录追溯同一个目标的数据、判断和报告。</desc>
+<defs>
+<marker id="tip-next" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 9 5 L 0 10 Z" fill="#39596E"/>
+</marker>
+<marker id="tip-optional" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 9 5 L 0 10 Z" fill="#5D447E"/>
+</marker>
+<marker id="tip-accepted" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 9 5 L 0 10 Z" fill="#006853"/>
+</marker>
+<marker id="tip-revise" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 9 5 L 0 10 Z" fill="#9C3A23"/>
+</marker>
+<marker id="tip-submit" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 9 5 L 0 10 Z" fill="#25558A"/>
+</marker>
+</defs>
+<rect width="896" height="943" rx="13" fill="#F3F6FA"/>
+<text x="24" y="44" font-size="29" font-weight="700" fill="#142D43" text-anchor="start">单个目标的运行目录</text>
+<text x="24" y="76" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">通过产物索引和审核记录追溯同一个目标的数据、判断和报告。</text>
+<path d="M 448 193 V 680" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M 448 275 H 432" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<path d="M 448 275 H 464" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<g id="sci">
+<rect x="24" y="221" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="40" y="248" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">sci/</text>
+<text x="40" y="273" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">目标身份和观测清单</text>
+<text x="40" y="293" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">科研任务书和档案匹配证据</text>
+<text x="40" y="313" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">report/ · 双语科研报告与证据</text>
+</g>
+<g id="spec">
+<rect x="464" y="221" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="480" y="248" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">spec/</text>
+<text x="480" y="273" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">档案覆盖与物理曝光台账</text>
+<text x="480" y="293" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">经审核的合并谱大气参数和线宽</text>
+<text x="480" y="313" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">accepted_rv.csv · 已审核逐曝光速度</text>
+</g>
+<path d="M 448 410 H 432" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<path d="M 448 410 H 464" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<g id="phot">
+<rect x="24" y="356" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="40" y="383" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">phot/</text>
+<text x="40" y="408" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">冻结的宽带测光</text>
+<text x="40" y="428" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">single/ · 单光球拟合</text>
+<text x="40" y="448" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">binary/ · 有分量证据时拟合双光球</text>
+</g>
+<g id="time">
+<rect x="464" y="356" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="480" y="383" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">time/</text>
+<text x="480" y="408" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">combined/ · 采用的周期、倍率与历元</text>
+<text x="480" y="428" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">eclipse_timing/ · 分段食时与 O−C</text>
+<text x="480" y="448" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">O−C 为实测食时减预测食时。</text>
+</g>
+<path d="M 448 545 H 432" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<path d="M 448 545 H 464" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<g id="lc">
+<rect x="24" y="491" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="40" y="518" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">lc/</text>
+<text x="40" y="543" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">standardized/ · 已审核光变</text>
+<text x="40" y="563" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">phoebe/ · 预拟合、几何对照及采样审核</text>
+<text x="40" y="583" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">final_mcmc.bundle · 采样模型</text>
+</g>
+<g id="ver">
+<rect x="464" y="491" width="408" height="111" rx="9" fill="#E6EFF9" stroke="#7A96B4" stroke-width="1.4"/>
+<text x="480" y="518" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">ver/</text>
+<text x="480" y="543" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">physical_consistency.json · 跨模块核对</text>
+<text x="480" y="563" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">verified_registry.json · 报告证据</text>
+<text x="480" y="583" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">corrections/ · 配对矫正与重新核验</text>
+</g>
+<path d="M 448 680 H 432" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<path d="M 448 680 H 464" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<g id="log">
+<rect x="24" y="626" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="40" y="653" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">log/reviews/</text>
+<text x="40" y="678" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">各阶段审核票据</text>
+<text x="40" y="698" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">审核者、决定与理由</text>
+<text x="40" y="718" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">实际查阅材料的路径与哈希值</text>
+</g>
+<g id="summary">
+<rect x="464" y="626" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="480" y="653" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">summary/</text>
+<text x="480" y="678" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">面向读者的流程状态</text>
+<text x="480" y="698" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">usage/ · 模型用量记录</text>
+<text x="480" y="718" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">科研结论见 sci/report/。</text>
+</g>
+<g id="root">
+<rect x="24" y="102" width="848" height="91" rx="9" fill="#16334D" stroke="#16334D" stroke-width="1.4"/>
+<text x="40" y="129" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">runs/coord_&lt;ra_tag&gt;_&lt;dec_tag&gt;/</text>
+<text x="40" y="154" font-size="17" font-weight="400" fill="#E4EEF7" text-anchor="start">input.yaml · 目标   |   state.md · 交接   |   workflow_state.json · 阶段</text>
+<text x="40" y="174" font-size="17" font-weight="400" fill="#E4EEF7" text-anchor="start">artifact_index.json · 产物位置   |   run_manifest.json · 运行配置</text>
+</g>
+<path d="M 247 821 H 328" fill="none" stroke="#006853" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-accepted)"/>
+<path d="M 568 821 H 649" fill="none" stroke="#006853" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-accepted)"/>
+<text x="288" y="797" font-size="15" font-weight="700" fill="#006853" text-anchor="middle">核验通过</text>
+<text x="608" y="797" font-size="15" font-weight="700" fill="#006853" text-anchor="middle">附限制引用</text>
+<g id="ticket">
+<rect x="24" y="800" width="223" height="44" rx="9" fill="#E6EFF9" stroke="#7A96B4" stroke-width="1.4"/>
+<text x="40" y="827" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">审核票据</text>
+</g>
+<g id="registry">
+<rect x="328" y="800" width="240" height="44" rx="9" fill="#E3F2EC" stroke="#74A697" stroke-width="1.4"/>
+<text x="344" y="827" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">已登记证据</text>
+</g>
+<g id="report">
+<rect x="649" y="800" width="223" height="44" rx="9" fill="#16334D" stroke="#16334D" stroke-width="1.4"/>
+<text x="665" y="827" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">Sci 科研报告</text>
+</g>
+<text x="24" y="883" font-size="16" font-weight="400" fill="#354C60" text-anchor="start">数值阶段保留可编辑脚本、设置、冻结输入、SHA-256 哈希和复跑命令。</text>
+<text x="24" y="905" font-size="16" font-weight="400" fill="#354C60" text-anchor="start">Evol 默认冻结。用户明确点名且输入通过审核后才生成规划产物。</text>
+</svg>

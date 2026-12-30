@@ -1,53 +1,51 @@
 # Binary Agent
 
+[中文](README.zh-CN.md) | [Architecture](README.md#architecture) | [Source access](src/README.md)
+
 **An end-to-end scientific agent for individualized binary-star orbital analysis at scale.**
 
-面向双星解轨的端到端科研智能体，支持规模化逐源个性化分析。本仓库为架构与技术成果展示，不包含可执行的核心科学计算程序。
+This public repository is a technical portfolio and architecture showcase. The production implementation, scientific decision rules and runnable astronomical fitting code are maintained privately. Selected source may be provided by the author for authorized technical review; please contact the repository owner.
 
-## Architecture / 系统架构
+![Binary Agent overview](workflow-overview.en.svg)
 
-```mermaid
-flowchart TD
-    A[Target coordinates or observations] --> B[Coordinator]
-    B --> C[Scientific context]
-    B --> D[Spectroscopy and RV]
-    B --> E[Photometry and SED]
-    B --> F[Light curves and geometry]
-    B --> G[Orbital timing]
-    B --> H[Evolution planning]
-    B --> I[Verification]
-    C & D & E & F & G & H --> I
-    I --> J[Evidence and scientific report]
-    I --> K[Structured task state]
-    K --> B
-```
+![Roche surfaces](roche-surfaces.en.svg)
 
-One coordinator organizes seven professional modules and 18 analysis stages. The model selects and reviews scientific actions, numerical tools execute calculations, and structured records preserve task progress, evidence, uncertainty and intermediate products. The system supports long-running tasks and resumption across sessions.
+## Why Binary Agent?
+
+Traditional binary-star analysis requires expert decisions at each source: identifying the target, selecting observations, interpreting spectra, establishing candidate orbital periods, choosing physical models and verifying the results. Binary Agent combines a language model, domain-specific workflows and scientific computing tools to scale this individualized process instead of merely applying a fixed statistic to a large catalog.
+
+## Architecture
+
+One coordinator organizes seven scientific modules and 18 analysis stages. The language model chooses and reviews actions; numerical tools perform calculations, and structured records preserve observations, decisions, evidence and uncertainty. The modular workflow supports resumption across sessions and can adapt the analysis to the available observations.
+
+![Module map](mind-map.en.svg)
 
 | Module | Responsibility |
-| --- | --- |
-| Sci | Target identification, observation discovery, scientific context and reporting |
-| Spec | Spectroscopy, atmospheric properties and radial velocity |
+|---|---|
+| Sci | Target identification, observation discovery, scientific context and report |
+| Spec | Spectroscopy, atmospheric properties and radial-velocity measurements |
 | Phot | Spectral energy distribution and photometric constraints |
 | LC | Light-curve modeling and orbital geometry |
 | Time | Period, epoch and timing analysis |
 | Evol | Stellar-evolution planning and readiness |
-| Ver | Evidence verification, cross-checks and correction |
+| Ver | Evidence verification, cross-checks, and correction |
 
-## Scientific motivation / 科学意义
+[Source placeholders](src/README.md)
 
-Traditional binary-star analysis requires individualized expert judgment about observations, candidate periods, physical models and result verification. Binary Agent combines language-model reasoning, domain knowledge and scientific calculation to scale that source-by-source process, rather than merely applying a fixed statistic to a catalog.
+## Selected validation examples
 
-## Five layers / 五层架构
+| Detached binary: AI Phe | Contact binary: DK Cyg |
+| --- | --- |
+| ![AI Phe benchmark](ai-phe-q.png) | ![DK Cyg benchmark](dk-cyg-contact.png) |
 
-- **Model:** scientific reasoning and action selection.
-- **Knowledge:** reusable professional guidance and physical constraints.
-- **Tools:** numerical calculations and diagnostic visualization.
-- **Memory:** task progress, evidence references and artifact index.
-- **Orchestration:** stage ordering, review and recovery.
+These figures illustrate the geometry and observational validation workflow. The production fitting routines and reproduction scripts are not included in the public showcase.
 
-## Implementation access / 源码获取
+## Traceability
 
-This repository is a public technical showcase, not an open-source software release. No separate open-source license is granted. For access to implementation or authorized technical review, please contact the author **JZY-Naoc** via GitHub.
+![Single-target structure](single-source-layout.en.svg)
 
-如需获取核心实现或进行进一步技术审阅，请联系作者。
+The system records the task state, evidence and data-product index rather than relying only on a model's conversational context. These records support review and continuation of long-running scientific tasks.
+
+## Access and license
+
+This is a public showcase, **not an open-source software release**. No separate open-source license is granted. For access to the withheld implementation or authorized technical review, please contact **JZY-Naoc** through GitHub. 

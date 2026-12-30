@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="943" viewBox="0 0 896 943" role="img" lang="en" aria-labelledby="title desc" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, WenQuanYi Zen Hei, sans-serif">
+<title id="title">Single-target run directory</title>
+<desc id="desc">Use the artifact index and review records to trace the data, decisions and report for one target.</desc>
+<defs>
+<marker id="tip-next" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 9 5 L 0 10 Z" fill="#39596E"/>
+</marker>
+<marker id="tip-optional" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 9 5 L 0 10 Z" fill="#5D447E"/>
+</marker>
+<marker id="tip-accepted" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 9 5 L 0 10 Z" fill="#006853"/>
+</marker>
+<marker id="tip-revise" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 9 5 L 0 10 Z" fill="#9C3A23"/>
+</marker>
+<marker id="tip-submit" viewBox="0 0 10 10" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M 0 0 L 9 5 L 0 10 Z" fill="#25558A"/>
+</marker>
+</defs>
+<rect width="896" height="943" rx="13" fill="#F3F6FA"/>
+<text x="24" y="44" font-size="29" font-weight="700" fill="#142D43" text-anchor="start">Single-target run directory</text>
+<text x="24" y="76" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">Use the artifact index and review records to trace the data, decisions and report for one target.</text>
+<path d="M 448 193 V 680" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M 448 275 H 432" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<path d="M 448 275 H 464" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<g id="sci">
+<rect x="24" y="221" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="40" y="248" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">sci/</text>
+<text x="40" y="273" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">Target identity and observation inventory</text>
+<text x="40" y="293" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">Science brief and archive matches</text>
+<text x="40" y="313" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">report/ · bilingual report and evidence</text>
+</g>
+<g id="spec">
+<rect x="464" y="221" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="480" y="248" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">spec/</text>
+<text x="480" y="273" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">Archive coverage and exposure ledger</text>
+<text x="480" y="293" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">Reviewed coadd atmosphere and line widths</text>
+<text x="480" y="313" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">accepted_rv.csv · vetted exposure velocities</text>
+</g>
+<path d="M 448 410 H 432" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<path d="M 448 410 H 464" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<g id="phot">
+<rect x="24" y="356" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="40" y="383" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">phot/</text>
+<text x="40" y="408" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">Frozen broadband measurements</text>
+<text x="40" y="428" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">single/ · one-photosphere fit</text>
+<text x="40" y="448" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">binary/ · component fit when supported</text>
+</g>
+<g id="time">
+<rect x="464" y="356" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="480" y="383" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">time/</text>
+<text x="480" y="408" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">combined/ · period, factor and epoch</text>
+<text x="480" y="428" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">eclipse_timing/ · eclipse times and O−C</text>
+<text x="480" y="448" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">O−C measures observed minus predicted times.</text>
+</g>
+<path d="M 448 545 H 432" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<path d="M 448 545 H 464" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<g id="lc">
+<rect x="24" y="491" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="40" y="518" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">lc/</text>
+<text x="40" y="543" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">standardized/ · vetted light curves</text>
+<text x="40" y="563" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">phoebe/ · prefit, geometry comparison and gate</text>
+<text x="40" y="583" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">final_mcmc.bundle · sampled model</text>
+</g>
+<g id="ver">
+<rect x="464" y="491" width="408" height="111" rx="9" fill="#E6EFF9" stroke="#7A96B4" stroke-width="1.4"/>
+<text x="480" y="518" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">ver/</text>
+<text x="480" y="543" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">physical_consistency.json · cross-checks</text>
+<text x="480" y="563" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">verified_registry.json · report evidence</text>
+<text x="480" y="583" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">corrections/ · paired repair and reverification</text>
+</g>
+<path d="M 448 680 H 432" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<path d="M 448 680 H 464" fill="none" stroke="#39596E" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-next)"/>
+<g id="log">
+<rect x="24" y="626" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="40" y="653" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">log/reviews/</text>
+<text x="40" y="678" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">Stage review tickets</text>
+<text x="40" y="698" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">Reviewer, decision and reasons</text>
+<text x="40" y="718" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">Paths and hashes for inspected evidence</text>
+</g>
+<g id="summary">
+<rect x="464" y="626" width="408" height="111" rx="9" fill="#FFFFFF" stroke="#90A5B8" stroke-width="1.4"/>
+<text x="480" y="653" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">summary/</text>
+<text x="480" y="678" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">Workflow status for readers</text>
+<text x="480" y="698" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">usage/ · recorded model usage</text>
+<text x="480" y="718" font-size="17" font-weight="400" fill="#354C60" text-anchor="start">Find scientific conclusions under sci/report/.</text>
+</g>
+<g id="root">
+<rect x="24" y="102" width="848" height="91" rx="9" fill="#16334D" stroke="#16334D" stroke-width="1.4"/>
+<text x="40" y="129" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">runs/coord_&lt;ra_tag&gt;_&lt;dec_tag&gt;/</text>
+<text x="40" y="154" font-size="17" font-weight="400" fill="#E4EEF7" text-anchor="start">input.yaml · target   |   state.md · handoff   |   workflow_state.json · stages</text>
+<text x="40" y="174" font-size="17" font-weight="400" fill="#E4EEF7" text-anchor="start">artifact_index.json · products   |   run_manifest.json · settings</text>
+</g>
+<path d="M 247 821 H 328" fill="none" stroke="#006853" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-accepted)"/>
+<path d="M 568 821 H 649" fill="none" stroke="#006853" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#tip-accepted)"/>
+<text x="288" y="797" font-size="15" font-weight="700" fill="#006853" text-anchor="middle">Verified</text>
+<text x="608" y="797" font-size="15" font-weight="700" fill="#006853" text-anchor="middle">With limits</text>
+<g id="ticket">
+<rect x="24" y="800" width="223" height="44" rx="9" fill="#E6EFF9" stroke="#7A96B4" stroke-width="1.4"/>
+<text x="40" y="827" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Review tickets</text>
+</g>
+<g id="registry">
+<rect x="328" y="800" width="240" height="44" rx="9" fill="#E3F2EC" stroke="#74A697" stroke-width="1.4"/>
+<text x="344" y="827" font-size="20" font-weight="700" fill="#142D43" text-anchor="start">Registered evidence</text>
+</g>
+<g id="report">
+<rect x="649" y="800" width="223" height="44" rx="9" fill="#16334D" stroke="#16334D" stroke-width="1.4"/>
+<text x="665" y="827" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">Sci report</text>
+</g>
+<text x="24" y="883" font-size="16" font-weight="400" fill="#354C60" text-anchor="start">Numerical stages retain editable runners, settings, frozen inputs, SHA-256 hashes and rerun commands.</text>
+<text x="24" y="905" font-size="16" font-weight="400" fill="#354C60" text-anchor="start">Evol stays frozen by default. Its planning products appear only if requested and inputs pass review.</text>
+</svg>
